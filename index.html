@@ -1,0 +1,163 @@
+<!doctype html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>Share block</title>
+	<meta name="keywords" content="Скрипт" />
+	<meta name="description" content="Скрипт" />
+
+	<style>
+		body {
+			width: 600px;
+			margin: 50px auto;
+			background: #000;
+		}
+
+		@font-face {
+			font-family: 'justshare';
+			src: url('font/justshare.eot?37292557');
+			src: url('font/justshare.eot?37292557#iefix') format('embedded-opentype'),
+				 url('font/justshare.woff?37292557') format('woff'),
+				 url('font/justshare.ttf?37292557') format('truetype'),
+				 url('font/justshare.svg?37292557#justshare') format('svg');
+		}
+
+		@media screen and (-webkit-min-device-pixel-ratio:0) {
+			@font-face {
+				font-family: 'justshare';
+				src: url('font/justshare.svg?37292557#justshare') format('svg');
+			}
+
+			#justshare li { line-height: 1.8; }
+		}
+		 
+		#justshare a:before {
+			font-family: "justshare";
+			text-align: center;
+			line-height: 1em; 
+			font-size: 120%; 
+		}
+		 
+		.fb a:before { content: '\e802'; } 
+		.gp a:before { content: '\e803'; } 
+		.tw a:before { content: '\e801'; } 
+		.vk a:before { content: '\e800'; } 
+		.ok a:before { content: '\e804'; } 
+
+		#justshare a {
+			display: block;
+			width: 100%;
+			height: 100%;
+			text-decoration: none;
+			color: #FFF;
+		}
+
+		#justshare li {
+			position: relative;
+			float: left;
+			z-index: 10;
+
+			width: 40px;
+			height: 30px;
+			margin-left: -60px;
+			list-style: none;
+			border: 1px solid #3952a4;
+			border-left-color: #4a65b8;
+			border-right-color: #3952a4;
+			border-top-color: #4d69c3;
+			
+			color: #FFF;
+			font: 16px/1.9 Verdana, Arial, sans-serif;
+
+			text-align: center;
+			text-shadow: -1px 1px 1px #2d407d;
+
+			-webkit-transition: all .4s ease .05s;
+			-moz-transition: all .4s ease .05s;
+			-ms-transition: all .4s ease .05s;
+			-o-transition: all .4s ease .05s;
+			transition: all .4s ease .05s;
+
+			background: rgb(77,105,195); 
+			background: url(data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiA/Pgo8c3ZnIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgdmlld0JveD0iMCAwIDEgMSIgcHJlc2VydmVBc3BlY3RSYXRpbz0ibm9uZSI+CiAgPGxpbmVhckdyYWRpZW50IGlkPSJncmFkLXVjZ2ctZ2VuZXJhdGVkIiBncmFkaWVudFVuaXRzPSJ1c2VyU3BhY2VPblVzZSIgeDE9IjAlIiB5MT0iMCUiIHgyPSIwJSIgeTI9IjEwMCUiPgogICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzRkNjljMyIgc3RvcC1vcGFjaXR5PSIxIi8+CiAgICA8c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMzOTUyYTQiIHN0b3Atb3BhY2l0eT0iMSIvPgogIDwvbGluZWFyR3JhZGllbnQ+CiAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjEiIGhlaWdodD0iMSIgZmlsbD0idXJsKCNncmFkLXVjZ2ctZ2VuZXJhdGVkKSIgLz4KPC9zdmc+);
+			background: -moz-linear-gradient(top,  rgba(77,105,195,1) 0%, rgba(57,82,164,1) 100%); 
+			background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,rgba(77,105,195,1)), color-stop(100%,rgba(57,82,164,1))); 
+			background: -webkit-linear-gradient(top,  rgba(77,105,195,1) 0%,rgba(57,82,164,1) 100%);
+			background: -o-linear-gradient(top,  rgba(77,105,195,1) 0%,rgba(57,82,164,1) 100%); 
+			background: -ms-linear-gradient(top,  rgba(77,105,195,1) 0%,rgba(57,82,164,1) 100%); 
+			background: linear-gradient(to bottom,  rgba(77,105,195,1) 0%,rgba(57,82,164,1) 100%);
+			filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#4d69c3', endColorstr='#3952a4',GradientType=0 ); 
+		}
+
+		#justshare:after {
+			display: table;
+			content: " ";
+			clear: both;
+		}
+
+		#justshare:hover li {
+			margin-left: 0;
+		}
+
+		#justshare li:first-child {
+			cursor: default;
+			margin-left: 0px;
+			z-index: 20;
+			width: 70px;
+			-webkit-border-radius: 2px;
+			-moz-border-radius: 2px;
+			border-radius: 2px;
+			-webkit-transition: all 0 ease .1s;
+			-moz-transition: all 0 ease .1s;
+			-ms-transition: all 0 ease .1s;
+			-o-transition: all 0 ease .1s;
+			transition: all 0 ease .1s;
+		}
+
+		#justshare:hover li:first-child {
+			-webkit-border-radius: 2px 0 0 2px;
+			-moz-border-radius: 2px 0 0 2px;
+			border-radius: 2px 0 0 2px;
+			-webkit-transition: all .4s ease .07s;
+			-moz-transition: all .4s ease .07s;
+			-ms-transition: all .4s ease .07s;
+			-o-transition: all .4s ease .07s;
+			transition: all .4s ease .07s;
+		}
+
+		#justshare:hover li:last-child {
+			-webkit-border-radius: 0 2px 2px 0;
+			-moz-border-radius: 0 2px 2px 0;
+			border-radius: 0 2px 2px 0;
+		}
+	</style>
+</head>
+<body>
+	<div id='justshare'>
+		<ul>
+			<li>Share</li>
+			<li class='vk'><a class="test" href="http://vk.com/share.php?url="></a></li>
+			<li class='fb'><a class="test" href="http://www.facebook.com/sharer/sharer.php?s=100&p[url]="></a></li>
+			<li class='tw'><a class="test" href="http://twitter.com/home?status="></a></li>
+			<li class='gp'><a class="test" href="http://plus.google.com/share?url="></a></li>
+			<li class='ok'><a class="test" href="http://www.odnoklassniki.ru/dk?st.cmd=addShare&st.s=1&st._surl="></a></li>
+		</ul>	
+	</div>
+	<script>
+		window.onload = function() {
+			var share = document.getElementById('justshare'),
+				links = share.getElementsByTagName('li');
+			console.dir(links)
+
+			links.forEach(function(link) {
+				link.href += location.href;
+				link.onclick = function() {
+					popup = window.open(this.href,'','location,width=626,height=436,top=0'); 
+					popup.focus(); 
+					return false;
+				};
+			});
+		}
+	</script>
+</body>
+</html>
