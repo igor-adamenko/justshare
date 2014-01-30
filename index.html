@@ -4,15 +4,23 @@
 	<meta charset="UTF-8">
 	<title>Share block</title>
 	<link rel="stylesheet" href="style.css">
+	<link rel="stylesheet" id="position" href="position/inline.css">
 	<link rel="stylesheet" id="color" href="colors/white.css">
 	<script src="js.js"></script>
 	<script>
 		window.onload = function() {
+			if (location.href.indexOf('#justshare') == -1) { location.href += "#justshare"; }
 			var	inputs = document.getElementsByTagName('input');
 			for (var i = inputs.length - 1; i >= 0; i--) {
 				inputs[i].onchange = function() {
 					if (this.name == 'color') {
 						document.getElementById('color').href = 'colors/' + this.value + '.css';
+					}
+
+					if (this.name == 'position') {
+						document.getElementById('position').href = 'position/' + this.value + '.css';
+						if (this.value == 'float') { document.getElementsByTagName('li')[0].innerHTML = '+'; } 
+						else { document.getElementsByTagName('li')[0].innerHTML = 'Поделиться'; }
 					}
 				}
 			};
@@ -25,14 +33,25 @@
 			background: #f1f1f1;
 			font: 16px/1.5 Verdana, Helvetica, sans-serif;
 		}
+
+		#switch {
+			position: fixed;
+			top: 25%;
+			left: 20px;
+			padding: 0 20px;
+			background: #FFF;
+		}
 	</style>
 </head>
 <body>
 	<article>
 		<h1>Lorem ipsum dolor.</h1>
-		<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Unde, mollitia omnis ea possimus placeat rerum adipisci ipsam totam distinctio itaque quo eveniet iure cumque molestias incidunt odio iusto ab a.</p>
-		<p>Ut, aperiam, assumenda voluptate praesentium totam ducimus quas sit fuga omnis inventore. Voluptatem, placeat, ea, amet natus fugiat ratione ducimus fugit assumenda veritatis illum dolore saepe repellendus quia mollitia tempore.</p>
-		<p>Distinctio, aspernatur cumque recusandae fugiat doloremque impedit cupiditate temporibus beatae sed earum dolor nesciunt quod! Ullam, officiis, saepe, laudantium, odit sit fuga ut similique doloribus impedit fugiat ab dignissimos amet.</p>
+		<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Obcaecati inventore cupiditate reiciendis perferendis libero est eos maxime eligendi. Modi, mollitia vero repellat aut rem ex aliquam maxime quas. Mollitia, dicta.</p>
+		<p>Dolor, molestias cum inventore ipsa modi laudantium harum tempore architecto dolorem animi. Aliquid, iure, vel, labore, cum vero voluptates sunt illum repellendus commodi repudiandae perspiciatis illo eius optio pariatur ducimus.</p>
+		<p>Nobis, illum, aspernatur, id, nihil ipsam doloremque distinctio laborum laudantium eveniet quidem sed ratione suscipit quo magnam voluptatem sint earum molestiae animi voluptates commodi ipsa quasi itaque ex adipisci placeat?</p>
+		<p>Ullam, iste, voluptate, repudiandae accusantium quam enim earum saepe ipsam quidem nemo ab dolore laboriosam ipsa dolor asperiores sed amet rerum porro sapiente assumenda aspernatur unde obcaecati possimus temporibus blanditiis.</p>
+		<p>In, culpa, recusandae et consequatur reiciendis blanditiis. Nisi, architecto, esse nobis consequuntur nostrum sunt velit sequi at impedit hic veniam aliquam fugit ut optio est eligendi facere. Dignissimos, itaque, totam!</p>
+		<p>Quos modi praesentium neque atque explicabo veniam itaque! Velit, ipsam, id, accusamus natus nostrum repudiandae iure libero eum quaerat illo nemo quis repellendus ut deleniti molestias dolores iste enim expedita!</p>
 	</article>
 	<div id='justshare'>
 		<ul>
@@ -46,10 +65,15 @@
 	</div>
 	<div id="switch">
 		<p>Цвет: <br>
-			<input type="radio" name="color" value="white" checked> Белый <br>
-			<input type="radio" name="color" value="orange"> Оранжевый <br>
-			<input type="radio" name="color" value="blue"> Синий <br>
-			<input type="radio" name="color" value="black"> Черный</p>
+			<label><input type="radio" name="color" value="white" checked> Белый <br></label>
+			<label><input type="radio" name="color" value="orange"> Оранжевый <br></label>
+			<label><input type="radio" name="color" value="blue"> Синий <br></label>
+			<label><input type="radio" name="color" value="black"> Черный</label>
+		</p>
+		<p>Позиционирование: <br>
+			<label><input type="radio" name="position" value="inline" checked> Под текстом <br></label>
+			<label><input type="radio" name="position" value="float"> Плавающий</label>
+		</p>
 	</div>
 </body>
 </html>

@@ -27,10 +27,6 @@
 
 	#justshare li { line-height: 1.8; }
 }
- 
-#justshare {
-	display: inline-block;
-}
 
 #justshare a:before {
 	font-family: "justshare";
@@ -53,9 +49,6 @@
 }
 
 #justshare a {
-	display: block;
-	width: 36px;
-	height: 100%;
 	text-decoration: none;
 }
 
@@ -66,11 +59,9 @@
 
 #justshare li {
 	position: relative;
-	float: left;
 	z-index: 10;
 
 	width: auto;
-	margin-left: -50px;
 	list-style: none;
 	
 	font: 16px/1.9 Verdana, Arial, sans-serif;
@@ -84,16 +75,9 @@
 	transition: margin .4s ease .05s;
 }
 
-#justshare:hover li {
-	margin-left: 0;
-}
-
 #justshare li:first-child {
 	cursor: default;
-	margin-left: 0px;
 	z-index: 20;
-	padding: 0 6px;
-	min-width: 50px;
 
 	-webkit-border-radius: 2px;
 	-moz-border-radius: 2px;
