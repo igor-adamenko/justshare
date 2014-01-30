@@ -1,0 +1,125 @@
+/*
+	'justshare' is main icon-font;
+	it contains only five icons: vk, facebook, twitter, google+ and odnoklassniki;
+	you may use your icons, obviously. as many as you want.
+
+	this file contains fonts and main logic.
+
+	(c) 2014 Igor Adamenko, http://igoradamenko.com
+	License: MIT
+*/
+
+@font-face {
+	font-family: 'justshare';
+	src: url('font/justshare.eot?37292557');
+	src: url('font/justshare.eot?37292557#iefix') format('embedded-opentype'),
+		 url('font/justshare.woff?37292557') format('woff'),
+		 url('font/justshare.ttf?37292557') format('truetype'),
+		 url('font/justshare.svg?37292557#justshare') format('svg');
+}
+
+/* hack for better smoothing and text vertical center in chrome */ 
+@media screen and (-webkit-min-device-pixel-ratio:0) {
+	@font-face {
+		font-family: 'justshare';
+		src: url('font/justshare.svg?37292557#justshare') format('svg');
+	}
+
+	#justshare li { line-height: 1.8; }
+}
+ 
+#justshare {
+	display: inline-block;
+}
+
+#justshare a:before {
+	font-family: "justshare";
+	text-align: center;
+	line-height: 1em; 
+	font-size: 120%; 
+}
+
+.fb a:before { content: '\e802'; } 
+.gp a:before { content: '\e803'; } 
+.tw a:before { content: '\e801'; } 
+.vk a:before { content: '\e800'; } 
+.ok a:before { content: '\e804'; } 
+
+/* clearfix */
+#justshare:after {
+	display: table;
+	content: " ";
+	clear: both;
+}
+
+#justshare a {
+	display: block;
+	width: 36px;
+	height: 100%;
+	text-decoration: none;
+}
+
+#justshare ul {
+	padding: 0;
+	margin: 0;
+}
+
+#justshare li {
+	position: relative;
+	float: left;
+	z-index: 10;
+
+	width: auto;
+	margin-left: -60px;
+	list-style: none;
+	
+	font: 16px/1.9 Verdana, Arial, sans-serif;
+
+	text-align: center;
+
+	-webkit-transition: all .4s ease .05s;
+	-moz-transition: all .4s ease .05s;
+	-ms-transition: all .4s ease .05s;
+	-o-transition: all .4s ease .05s;
+	transition: all .4s ease .05s;
+}
+
+#justshare:hover li {
+	margin-left: 0;
+}
+
+#justshare li:first-child {
+	cursor: default;
+	margin-left: 0px;
+	z-index: 20;
+	padding: 0 6px;
+
+	-webkit-border-radius: 2px;
+	-moz-border-radius: 2px;
+	border-radius: 2px;
+	
+	-webkit-transition: all 0 ease .1s;
+	-moz-transition: all 0 ease .1s;
+	-ms-transition: all 0 ease .1s;
+	-o-transition: all 0 ease .1s;
+	transition: all 0 ease .1s;
+}
+
+
+#justshare:hover li:first-child {
+	-webkit-border-radius: 2px 0 0 2px;
+	-moz-border-radius: 2px 0 0 2px;
+	border-radius: 2px 0 0 2px;
+
+	-webkit-transition: all .4s ease .07s;
+	-moz-transition: all .4s ease .07s;
+	-ms-transition: all .4s ease .07s;
+	-o-transition: all .4s ease .07s;
+	transition: all .4s ease .07s;
+}
+
+#justshare:hover li:last-child {
+	-webkit-border-radius: 0 2px 2px 0;
+	-moz-border-radius: 0 2px 2px 0;
+	border-radius: 0 2px 2px 0;
+}
