@@ -77,11 +77,11 @@
 
 	text-align: center;
 
-	-webkit-transition: all .4s ease .05s;
-	-moz-transition: all .4s ease .05s;
-	-ms-transition: all .4s ease .05s;
-	-o-transition: all .4s ease .05s;
-	transition: all .4s ease .05s;
+	-webkit-transition: margin .4s ease .05s;
+	-moz-transition: margin .4s ease .05s;
+	-ms-transition: margin .4s ease .05s;
+	-o-transition: margin .4s ease .05s;
+	transition: margin .4s ease .05s;
 }
 
 #justshare:hover li {
@@ -93,16 +93,17 @@
 	margin-left: 0px;
 	z-index: 20;
 	padding: 0 6px;
+	min-width: 50px;
 
 	-webkit-border-radius: 2px;
 	-moz-border-radius: 2px;
 	border-radius: 2px;
 	
-	-webkit-transition: all 0 ease .1s;
-	-moz-transition: all 0 ease .1s;
-	-ms-transition: all 0 ease .1s;
-	-o-transition: all 0 ease .1s;
-	transition: all 0 ease .1s;
+	-webkit-transition: border-radius 0 ease .1s;
+	-moz-transition: border-radius 0 ease .1s;
+	-ms-transition: border-radius 0 ease .1s;
+	-o-transition: border-radius 0 ease .1s;
+	transition: border-radius 0 ease .1s;
 }
 
 
@@ -111,11 +112,11 @@
 	-moz-border-radius: 2px 0 0 2px;
 	border-radius: 2px 0 0 2px;
 
-	-webkit-transition: all .4s ease .07s;
-	-moz-transition: all .4s ease .07s;
-	-ms-transition: all .4s ease .07s;
-	-o-transition: all .4s ease .07s;
-	transition: all .4s ease .07s;
+	-webkit-transition: margin .4s ease .07s;
+	-moz-transition: margin .4s ease .07s;
+	-ms-transition: margin .4s ease .07s;
+	-o-transition: margin .4s ease .07s;
+	transition: margin .4s ease .07s;
 }
 
 #justshare:hover li:last-child {
