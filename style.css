@@ -112,11 +112,11 @@
 	-moz-border-radius: 2px 0 0 2px;
 	border-radius: 2px 0 0 2px;
 
-	-webkit-transition: margin .4s ease .07s;
-	-moz-transition: margin .4s ease .07s;
-	-ms-transition: margin .4s ease .07s;
-	-o-transition: margin .4s ease .07s;
-	transition: margin .4s ease .07s;
+	-webkit-transition: border-radius .4s ease .07s;
+	-moz-transition: border-radius .4s ease .07s;
+	-ms-transition: border-radius .4s ease .07s;
+	-o-transition: border-radius .4s ease .07s;
+	transition: border-radius .4s ease .07s;
 }
 
 #justshare:hover li:last-child {
