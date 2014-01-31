@@ -91,7 +91,7 @@
 }
 
 
-#justshare:hover li:first-child {
+#justshare:hover li:first-child, #justshare.hover li:first-child {
 	-webkit-border-radius: 2px 0 0 2px;
 	-moz-border-radius: 2px 0 0 2px;
 	border-radius: 2px 0 0 2px;
@@ -103,7 +103,7 @@
 	transition: border-radius .4s ease .07s;
 }
 
-#justshare:hover li:last-child {
+#justshare:hover li:last-child, #justshare.hover li:last-child {
 	-webkit-border-radius: 0 2px 2px 0;
 	-moz-border-radius: 0 2px 2px 0;
 	border-radius: 0 2px 2px 0;

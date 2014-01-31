@@ -23,7 +23,7 @@
 	margin-left: -50px;
 }
 
-#justshare:hover li {
+#justshare:hover li, #justshare.hover li {
 	margin-left: 0;
 }
 

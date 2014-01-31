@@ -8,23 +8,26 @@
 	<link rel="stylesheet" id="color" href="colors/white.css">
 	<script src="js.js"></script>
 	<script>
-		window.onload = function() {
+		addEventListener('load', function() {
 			if (location.href.indexOf('#justshare') == -1) { location.href += "#justshare"; }
-			var	inputs = document.getElementsByTagName('input');
+
+			var	inputs = document.getElementsByTagName('input'),
+				colors = document.getElementById('color'),
+				positions = document.getElementById('position'),
+				title = document.getElementsByTagName('li')[0];
+
 			for (var i = inputs.length - 1; i >= 0; i--) {
 				inputs[i].onchange = function() {
 					if (this.name == 'color') {
-						document.getElementById('color').href = 'colors/' + this.value + '.css';
-					}
-
-					if (this.name == 'position') {
-						document.getElementById('position').href = 'position/' + this.value + '.css';
-						if (this.value == 'float') { document.getElementsByTagName('li')[0].innerHTML = '+'; } 
-						else { document.getElementsByTagName('li')[0].innerHTML = 'Поделиться'; }
+						colors.href = 'colors/' + this.value + '.css';
+					} else {
+						positions.href = 'position/' + this.value + '.css';
+						if (this.value == 'float') { title.innerHTML = '+'; } 
+						else { title.innerHTML = 'Поделиться'; }
 					}
 				}
 			};
-		}
+		});
 	</script>
 	<style>
 		body {
@@ -70,7 +73,7 @@
 			<label><input type="radio" name="color" value="blue"> Синий <br></label>
 			<label><input type="radio" name="color" value="black"> Черный</label>
 		</p>
-		<p>Позиционирование: <br>
+		<p>Положение: <br>
 			<label><input type="radio" name="position" value="inline" checked> Под текстом <br></label>
 			<label><input type="radio" name="position" value="float"> Плавающий</label>
 		</p>
